@@ -88,10 +88,9 @@ sudo systemctl status pokelink-frontend
 
 ## Blob
 
-- Install nginx and enable it as a service
+- Install nginx
 - Run:
 ```sudo nano /etc/nginx/sites-available/pokelink-production-blob```
-
 - Enter:
 ```
 server {
@@ -109,7 +108,6 @@ server {
     error_log /var/log/nginx/pokelink_production_blob_error.log;
 }
 ```
-
 - Run the following commands:
 ```
 sudo ln -s /etc/nginx/sites-available/pokelink-production-blob /etc/nginx/sites-enabled/
