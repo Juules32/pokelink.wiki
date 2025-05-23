@@ -14,6 +14,10 @@ uvicorn main:app --reload --port 80             # Run the webserver
 
 - Visit [localhost/docs](http://localhost/docs) to see if the backend is running.
 
+# File Server (Blob)
+- Having generated the graph_data.pkl file, host it, for example with python using:
+`python -m http.server 12345 -d backend`
+
 # Frontend
 
 - Navigate to `/frontend`
