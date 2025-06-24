@@ -59,6 +59,10 @@ sudo systemctl status pokelink-backend
 ```
 
 ## Frontend
+- In the frontend folder, run:
+```
+npm run build
+```
 
 - Create a service file:
 ```sudo nano /etc/systemd/system/pokelink-frontend.service```
