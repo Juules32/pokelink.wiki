@@ -2,7 +2,7 @@
 
 - Have a postgres database running.
 - Navigate to `/backend`
-- Copy `.env.example` to `.env.development` and fill in the values
+- Copy `.env.example` to `.env` and fill in the values
 - Run the following commands:
 ```
 pip install -r requirements.txt                       # Install dependencies
