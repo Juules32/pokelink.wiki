@@ -9,7 +9,7 @@ pip install -r requirements.txt                       # Install dependencies
 python -m data_generation.pokemon_data_generation     # Generate pokemon JSON data from pokeAPI
 python -m data_generation.graph_data_generation       # Generate graph from pokemon data
 python setup.py                                       # Generate tables and template puzzles on the DB
-uvicorn main:app --reload --port 80                   # Run the webserver
+python -m uvicorn main:app --reload --port 80         # Run the webserver
 ```
 
 - Visit [localhost/docs](http://localhost/docs) to see if the backend is running.
