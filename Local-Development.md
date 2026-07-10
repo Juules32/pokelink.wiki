@@ -22,7 +22,7 @@ uvicorn main:app --reload --port 80                   # Run the webserver
 
 - Navigate to `/frontend`
 - Copy `.env.example` to `.env.development` and fill in the values
-- Run the following copmmands:
+- Run the following commands:
 ```
 npm i                                           # Install dependencies
 npm run dev                                     # Run the webserver
